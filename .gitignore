@@ -16,3 +16,8 @@ __pycache__/
 # Environment
 .env
 .venv/
+
+# Gas Town (added by gt)
+.runtime/
+.claude/
+.logs/
